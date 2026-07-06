@@ -115,21 +115,8 @@ Place the file at:
 data/WA_Fn-UseC-Telco-Customer-Churn.csv
 ```
 
-### 4. Run the Pipeline (30 seconds)
-
-```bash
-# Fast direct execution (recommended for capstone sprint)
-python main.py
-
-# Full ADK agent orchestration (demonstrates complete framework)
+### 4. # Recommended: Full ADK agent orchestration
 python main.py --mode adk
-
-# Interactive Vibe Coding mode (iterative refinement)
-python main.py --mode vibe
-
-# Demo preview (no data needed — shows expected output)
-python main.py --mode demo
-```
 
 ---
 
@@ -224,7 +211,7 @@ vibe> run
 ...
 ```
 
-**Why this matters for recruiters**: Demonstrates comfort with AI-augmented development workflows, rapid prototyping, and iterative problem-solving — core skills for modern Data Science roles.
+ Demonstrates comfort with AI-augmented development workflows, rapid prototyping, and iterative problem-solving — core skills for modern Data Science roles.
 
 ---
 
@@ -296,7 +283,7 @@ The custom MCP server implements:
 
 ---
 
-## 💼 For Recruiters: Why This Project Matters
+# Why This Project Matters
 
 ### Technical Skills Demonstrated
 - **Agentic AI Architecture**: Designing multi-agent systems with clear separation of concerns
